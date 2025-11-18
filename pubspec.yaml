@@ -1,0 +1,60 @@
+name: bacaan_sholat_apps
+description: A new Flutter project for Bacaan Sholat Apps.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 "
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.10+1
+  font_awesome_flutter: ^10.4.0
+
+  # Firebase Core & Authentication
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.3
+  firebase_analytics: ^11.3.4
+
+  # Social Login
+  google_sign_in: ^6.2.1
+  flutter_facebook_auth: ^7.1.2
+  sign_in_with_apple: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/icon_google.png
+    - assets/icons/icon_facebook.png
+    - assets/icons/icon_apple.png
+    - assets/images/bg_shalat.png
+    - assets/images/bg_doa.png
+    - assets/images/bg_quran.jpg
+    - assets/images/ic_bacaan.png
+    - assets/images/ic_doa.png
+    - assets/images/ic_niat.png
+    - assets/images/login_bottom.png
+    - assets/images/main_bottom.png
+    - assets/images/main_top.png
+    - assets/images/signup_top.png
+    - assets/icons/google-plus.svg
+    - assets/icons/chat.svg
+    - assets/icons/signup.svg
+    - assets/icons/login.svg
+    - assets/icons/facebook.svg
+    - assets/icons/twitter.svg
+    - assets/data/niatshalat.json
+    - assets/data/bacaanshalat.json

@@ -1,0 +1,12 @@
+<resources>
+    <!-- Nama aplikasi -->
+    <string name="app_name">Bacaan Sholat Apps</string>
+
+    <!-- Facebook App Configuration -->
+    <string name="facebook_app_id">791700413711239</string>
+    <string name="facebook_client_token">ed871fe1384cc5b3f2803b8a35ca3727</string>
+    <string name="fb_login_protocol_scheme">fb791700413711239</string>
+
+    <!-- Google Web Client ID (opsional, kalau pakai Firebase nanti) -->
+    <string name="google_web_client_id">YOUR_GOOGLE_WEB_CLIENT_ID_HERE</string>
+</resources>

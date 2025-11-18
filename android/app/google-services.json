@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "579369631097",
+    "project_id": "bacaan-sholat-953e0",
+    "storage_bucket": "bacaan-sholat-953e0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:579369631097:android:bdd43e3f546eaec6be03a8",
+        "android_client_info": {
+          "package_name": "com.example.bacaan_sholat_apps"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "579369631097-ftgqk12j0h224hdmll2osiau390o0tn3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.bacaan_sholat_apps",
+            "certificate_hash": "f6465529ffe97461b80a9b516a805108d6da91e9"
+          }
+        },
+        {
+          "client_id": "579369631097-qiv23jbdqqfu2cdaokrqdevnr8gbb9nj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA96CIw1WRMtwfIIq4O1NCBnsJAG47UM6Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "579369631097-qdgatt67h4korkolvkb8l60fvccluaur.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "579369631097-o5kt7ls6ieslcjdtss9fere6582b9sc0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.bacaanSholatApps"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
